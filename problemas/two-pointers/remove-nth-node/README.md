@@ -17,11 +17,13 @@ Saída:
 ```
 1 -> 2 -> 3 -> 5
 ```
+📑 Veja também a [visualização passo a passo em PDF](docs/RemoveNthNode-slide.pdf).
+
 
 ## Solução em Java
 A técnica usada foi **Two Pointers**, que permite resolver em apenas uma passada (`O(n)`), usando dois ponteiros com deslocamento de `n` posições.
 
-[👉 Veja o artigo completo no blog A Arte de Programar](https://aartedeprogramar.tech)
+[👉 Veja o artigo completo no blog A Arte de Programar](https://aartedeprogramar.tech/remove-nth-node-from-end-of-list-two-pointers-java/)
 
 ## Complexidade
 - **Tempo:** O(n)
